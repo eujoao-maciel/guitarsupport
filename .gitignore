@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# FreeCAD backups and temp files
+*.FCStd1
+*.FCStd2
+*.FCBak
+*.fcbak
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*~
